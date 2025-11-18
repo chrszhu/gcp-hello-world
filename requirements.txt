@@ -1,0 +1,1 @@
+# Only the default Flask dependency is required for GCP HTTP functions
